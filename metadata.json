@@ -1,0 +1,7 @@
+{
+  "name": "Astra Monadica",
+  "description": "An advanced Esoteric, Akashic, and Monadic astrology platform based on the Seven Rays and Alice A. Bailey's teachings.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
